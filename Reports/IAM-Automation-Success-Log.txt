@@ -1,0 +1,196 @@
+**********************
+PowerShell transcript start
+Start time: 20261207201331
+Username: ADEBOLA\ADEBOLA IBRAHIM
+RunAs User: ADEBOLA\ADEBOLA IBRAHIM
+Configuration Name: 
+Machine: ADEBOLA (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Program Files\WindowsApps\Microsoft.PowerShell_7.7.0.0_x64__8wekyb3d8bbwe\pwsh.exe
+Process ID: 19880
+PSVersion: 7.7.0
+PSEdition: Core
+GitCommitId: 7.7.0
+OS: Microsoft Windows 10.0.26300
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is C:\Entra Project\Logs\IAM-Automation-20261207-201331.txt
+
+=====================================
+Contoso IAM Automation Started
+=====================================
+
+Connected using Service Principal
+
+
+Running Bulk-User-Provisioning.ps1
+Bulk-User-Provisioning.ps1 completed
+
+Running Security-Groups.ps1
+
+Creating Security Groups...
+
+SG-Finance already exists.
+SG-HR already exists.
+SG-IT already exists.
+
+Security Group Creation Complete
+
+Security-Groups.ps1 completed
+
+Running Assign-Department-Users.ps1
+
+Assigning Users To Department Groups...
+
+Ava Garcia already in SG-HR
+Charlotte Roberts already in SG-IT
+Emma Davis already in SG-Finance
+Ethan Martin already in SG-IT
+Finance Admin already in SG-Finance
+HR Admin already in SG-HR
+Isabella Lewis already in SG-HR
+IT Admin already in SG-IT
+Jacob Scott already in SG-IT
+James Anderson already in SG-Finance
+Liam Clark already in SG-Finance
+Logan Parker already in SG-IT
+Lucas Harris already in SG-HR
+Mason King already in SG-HR
+Mia Nelson already in SG-IT
+Noah Evans already in SG-Finance
+Olivia Brown already in SG-Finance
+Sophia Jones already in SG-HR
+
+Department Membership Assignment Complete
+
+Assign-Department-Users.ps1 completed
+
+Running Administrative-Units.ps1
+
+Creating Administrative Units...
+
+AU-Finance already exists
+AU-HR already exists
+AU-IT already exists
+
+Administrative Unit report exported
+
+Administrative-Units.ps1 completed
+
+Running AU-Memberships.ps1
+
+Assigning Administrative Unit Memberships...
+
+Ava Garcia already in AU-HR
+Charlotte Roberts already in AU-IT
+Emma Davis already in AU-Finance
+Ethan Martin already in AU-IT
+Finance Admin already in AU-Finance
+HR Admin already in AU-HR
+Isabella Lewis already in AU-HR
+IT Admin already in AU-IT
+Jacob Scott already in AU-IT
+James Anderson already in AU-Finance
+Liam Clark already in AU-Finance
+Logan Parker already in AU-IT
+Lucas Harris already in AU-HR
+Mason King already in AU-HR
+Mia Nelson already in AU-IT
+Noah Evans already in AU-Finance
+Olivia Brown already in AU-Finance
+Sophia Jones already in AU-HR
+
+Administrative Unit memberships completed.
+AU-Memberships.ps1 completed
+
+Running Add-Grops-To-AUs.ps1
+
+Adding Groups to Administrative Units...
+
+SG-Finance already assigned
+SG-HR already assigned
+SG-IT already assigned
+
+Administrative Unit Group Memberships Completed.
+Add-Grops-To-AUs.ps1 completed
+
+Running Department-Admins.ps1
+
+Creating Departmental Administrator Accounts...
+
+Finance Admin already exists
+HR Admin already exists
+IT Admin already exists
+
+Department Administrator Creation Complete
+
+Department-Admins.ps1 completed
+
+Running Create-Role-Assignable-Groups.ps1
+
+Creating Role Assignable Groups...
+
+ROLE-Finance-User-Admins already exists
+ROLE-HR-User-Admins already exists
+ROLE-IT-Group-Admins already exists
+
+Role Assignable Group Creation Complete
+
+Create-Role-Assignable-Groups.ps1 completed
+
+Running Add-Admins-To-RoleGroups.ps1
+Finance Admin already assigned
+HR Admin already assigned
+IT Admin already assigned
+Add-Admins-To-RoleGroups.ps1 completed
+
+Running Assign-AU-Scoped-Roles.ps1
+
+Assigning AU Scoped Roles...
+
+AU Role Assignments already configured.
+
+Administrative Role Assignments Complete
+Assign-AU-Scoped-Roles.ps1 completed
+
+Running DepartmentMembershipReport.ps1
+
+Generating Department Membership Report...
+
+Department Membership Report Generated
+
+DepartmentMembershipReport.ps1 completed
+
+Generating Summary Reports
+
+=====================================
+Automation Completed
+=====================================
+
+ClientId               : c05df7ae-2f41-4ae6-91ff-391b6f65252d
+TenantId               : b8a74ac7-8520-49b8-8f7f-e3ed6b29e0d9
+Scopes                 : {User.ReadWrite.All, Group.Read.All, AdministrativeUnit.Read.All, Group.ReadWrite.All…}
+AuthType               : AppOnly
+TokenCredentialType    : ClientCertificate
+CertificateThumbprint  : 99603443B62F65B8BB84E681E315EC212364E5AA
+CertificateSubjectName : 
+SendCertificateChain   : False
+Account                : 
+LoginHint              : 
+HomeAccountId          : 
+AppName                : Contoso-IAM-Automation
+ContextScope           : Process
+Certificate            : 
+PSHostVersion          : 7.7.0
+ManagedIdentityId      : 
+ClientSecret           : 
+Environment            : Global
+WamEnabled             : True
+
+**********************
+PowerShell transcript end
+End time: 20261207201344
+**********************
